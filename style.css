@@ -116,6 +116,7 @@ th,td{text-align:left;vertical-align:top;padding:13px 18px 13px 0;border-top:1px
 /* deposit guide */
 .eg p{margin-bottom:12px}.steps td b{font-weight:650}.caveat{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:24px 0 26px;margin:32px 0}.caveat h3{margin-top:0}
 .cites{margin-bottom:26px}.cites div{padding:18px 0 20px;border-top:1px solid var(--line)}.cites dt{color:var(--ink);font-weight:620;margin-bottom:4px}
+.life .tbl{margin:0 0 38px}.life table{table-layout:fixed}.life caption{font-stretch:112%;font-size:19px;letter-spacing:-.015em}.life th,.life td{padding:9px 14px 9px 0}.life th:nth-child(2),.life td:nth-child(2){width:68px;font-variant-numeric:tabular-nums}.life th:nth-child(3),.life td:nth-child(3){width:112px;padding-right:0}.life td:nth-child(3){font-size:14.5px}
 /* faq */
 .ask{display:grid;grid-template-columns:1fr 1fr;background:var(--paper)}
 .ask>img{width:100%;height:100%;min-height:680px;object-fit:cover;object-position:72% 50%}
