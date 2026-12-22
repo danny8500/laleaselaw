@@ -13,11 +13,12 @@
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..700&display=swap">
-<link rel="stylesheet" href="/style.css?v=7">
+<link rel="stylesheet" href="/style.css?v=8">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header><a class="logo" href="/">LA Lease Law</a><nav aria-label="Main"><a href="/">Home</a><a href="/#issues">Common issues</a><a href="/small-claims.html">Small claims</a><a href="/about.html">About</a><a href="/contact.html">Contact</a></nav></header>
+<header><a class="logo" href="/">LA Lease Law</a><nav class="wide" aria-label="Main"><a href="/">Home</a><a href="/#issues">Common issues</a><a href="/small-claims.html">Small claims</a><a href="/about.html">About</a><a href="/contact.html">Contact</a></nav><details class="menu"><summary>Menu</summary><nav aria-label="Main"><a href="/">Home</a><a href="/#issues">Common issues</a><a href="/small-claims.html">Small claims</a><a href="/about.html">About</a><a href="/contact.html">Contact</a></nav></details></header>
+<script>{const m=document.querySelector(".menu");m.addEventListener("click",e=>{if(e.target.closest("a"))m.open=false});document.addEventListener("click",e=>{if(!m.contains(e.target))m.open=false});document.addEventListener("keydown",e=>{if(e.key==="Escape"&&m.open){m.open=false;m.firstChild.focus()}})}</script>
 <main id="main">
 
 <section class="page"><div class="prose"><h1>The fine print</h1>

@@ -57,6 +57,12 @@ nav a{text-decoration:none;padding:6px 0}nav a:hover,nav a[aria-current]{text-de
 .rules dl{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(28px,5vw,88px)}
 .rules dt{font-stretch:118%;font-weight:560;font-size:clamp(24px,2.3vw,36px);letter-spacing:-.03em;line-height:1.08;color:var(--ink);margin-bottom:14px}
 .rules>p{margin-top:52px;font-size:15px}
+/* phone menu */
+.menu,.menu:last-child{display:none;border:0;position:relative}
+.menu summary{padding:10px 24px 10px 14px;margin:-10px 0;font-size:16px;color:inherit}.menu summary::after{right:4px;top:15px;width:8px;height:8px}
+.menu nav{position:absolute;right:0;top:calc(100% + 14px);z-index:9;flex-direction:column;gap:0;width:min(270px,calc(100vw - 40px));background:var(--paper);color:var(--ink);padding:10px 22px;border-radius:14px;box-shadow:0 12px 40px rgba(10,14,35,.3);font-size:18px}
+.menu nav a{padding:13px 0}.menu nav a+a{border-top:1px solid var(--line)}
+
 /* walk-through */
 .walk{background:#131a36;color:#d5d8e6;padding:clamp(76px,9vw,150px) var(--gut) clamp(64px,7vw,110px)}
 .walk .lead,.walk .two-up{display:grid;grid-template-columns:1fr 1fr;gap:28px clamp(36px,6vw,110px)}.walk .lead{align-items:end}
@@ -149,7 +155,7 @@ ul{margin:12px 0 0;padding-left:19px}li{margin:6px 0}
 @media(max-width:700px){
  header{padding-top:20px;padding-bottom:20px}.logo{font-size:18px}
  .hero h1{font-size:min(17vw,14svh);top:92px;line-height:.92}.hero-b{flex-direction:column;align-items:flex-start;gap:24px}
- header nav{font-size:15px;gap:18px}header nav a[href="/"],header nav a[href="/#issues"],header nav a[href="/about.html"]{display:none}
+ header .wide{display:none}.menu,.menu:last-child{display:block}
  .law .lead,.law dl div{grid-template-columns:1fr}.glance dl{grid-template-columns:1fr 1fr}
  .issues dl div{grid-template-columns:1fr}
  .intro,.cols,.rules dl,.local dl,.two{grid-template-columns:1fr}.intro img{width:78%;margin-left:auto}
