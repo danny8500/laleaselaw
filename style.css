@@ -113,6 +113,9 @@ th,td{text-align:left;vertical-align:top;padding:13px 18px 13px 0;border-top:1px
 .eg{background:var(--butter);padding:26px clamp(20px,2.6vw,34px) 22px;margin:30px 0;color:#4a4029}.eg h3{margin:0 0 10px}
 .eg dl div{display:flex;justify-content:space-between;gap:20px;padding:10px 0;border-top:1px solid rgba(74,64,41,.25)}.eg dl div:first-child{border-top:0}.eg dd{font-variant-numeric:tabular-nums;white-space:nowrap}.eg .sum{color:var(--ink);font-weight:650}
 .script{padding-left:1.4em;margin:12px 0 26px;color:var(--ink)}.steps .note{font-size:15px;margin-top:30px}
+/* deposit guide */
+.eg p{margin-bottom:12px}.steps td b{font-weight:650}.caveat{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:24px 0 26px;margin:32px 0}.caveat h3{margin-top:0}
+.cites{margin-bottom:26px}.cites div{padding:18px 0 20px;border-top:1px solid var(--line)}.cites dt{color:var(--ink);font-weight:620;margin-bottom:4px}
 /* faq */
 .ask{display:grid;grid-template-columns:1fr 1fr;background:var(--paper)}
 .ask>img{width:100%;height:100%;min-height:680px;object-fit:cover;object-position:72% 50%}
@@ -165,3 +168,4 @@ ul{margin:12px 0 0;padding-left:19px}li{margin:6px 0}
  .two{gap:36px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+@media(max-width:900px){header .wide{display:none}.menu,.menu:last-child{display:block}}
