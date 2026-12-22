@@ -57,6 +57,18 @@ nav a{text-decoration:none;padding:6px 0}nav a:hover,nav a[aria-current]{text-de
 .rules dl{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(28px,5vw,88px)}
 .rules dt{font-stretch:118%;font-weight:560;font-size:clamp(24px,2.3vw,36px);letter-spacing:-.03em;line-height:1.08;color:var(--ink);margin-bottom:14px}
 .rules>p{margin-top:52px;font-size:15px}
+/* walk-through */
+.walk{background:#131a36;color:#d5d8e6;padding:clamp(76px,9vw,150px) var(--gut) clamp(64px,7vw,110px)}
+.walk .lead,.walk .two-up{display:grid;grid-template-columns:1fr 1fr;gap:28px clamp(36px,6vw,110px)}.walk .lead{align-items:end}
+.walk h2{font-size:clamp(38px,5.4vw,90px);color:#fff}.walk h3{color:#ffcf7a;font-size:clamp(22px,1.9vw,30px);margin-bottom:20px}
+.walk .lead p{font-size:18px;max-width:34em}.walk .two-up{margin-top:clamp(48px,5vw,84px)}
+.walk li{margin:12px 0;padding-left:.3em}.walk ol,.walk ul{padding-left:1.3em;max-width:36em}.walk b{color:#fff;font-weight:620}
+.walk .two-up p{max-width:36em}.walk .two-up p+p,.walk ul+p{margin-top:18px}
+.ask-for{margin-top:clamp(48px,5vw,84px);border-top:1px solid rgba(255,255,255,.25);padding-top:30px}
+.ask-for blockquote{margin:0;max-width:44em;font-size:clamp(19px,1.6vw,24px);line-height:1.45;color:#fff}
+.walk .src{margin-top:40px;font-size:15px}.walk a{color:#ffcf7a}
+@media(max-width:900px){.walk .lead,.walk .two-up{grid-template-columns:1fr}}
+
 /* issues */
 .issues{display:grid;grid-template-columns:4fr 8fr;gap:0 clamp(36px,6vw,110px);padding:clamp(80px,10vw,164px) var(--gut) clamp(72px,8vw,130px);scroll-margin-top:0}
 .issues .lead{position:sticky;top:48px;align-self:start}
